@@ -72,12 +72,23 @@ not link to private repositories or pull requests.
 
 ### v0.1.1 (2026-12-12)
 
+This release makes it easier to see what triggered your flows, spot changes you have not published yet, and call more APIs from a flow.
+
 **New**
 
-- Flows show when a published version has changes that are not yet published.
-- Agents have a trigger list, with a details page for each trigger.
-- Fetch nodes can send a JSON body with POST requests to HTTP API sources.
-- Workspace owners can find and add organization members from workspace settings.
+- Agents have a trigger list under Analytics that shows every event an agent received, with search, filters and a date range. Each trigger has a details page with its status, source, payload and the flows it started.
+- Flows show an **Unpublished changes** badge when a published version has saved edits that are not live on your agents yet. Publishing the version clears it.
+- Fetch nodes can send a JSON body with POST requests to HTTP API sources, so a flow can call search and filter APIs. Requires agent v0.1.1 or later; older agents send the request without the body.
+- Expression suggestions are available in the path, header and query parameter fields of HTTP nodes.
+- The execution details page refreshes by itself while a run is in progress.
+- Workspace owners can search for organization members and add them from workspace settings.
+- The only owner of a workspace can no longer be removed from the organization until another owner is assigned.
+
+**Fixed**
+
+- Undoing a node deletion in the flow builder restores the node with all its settings.
+- Profile pictures and initials look the same everywhere in the app.
+- Analytics tables and charts display correctly on smaller screens.
 
 ### v0.1.0 (2026-12-10)
 
